@@ -131,7 +131,6 @@
   gap: 0;
 }
 
-
 .p-fileupload.p-fileupload-basic .filelabel,
 .p-fileupload.p-fileupload-basic .p-fileupload-basic-content > span {
   padding: 0.5rem;
@@ -176,7 +175,8 @@
   width: min-content;
 }
 
-.p-select-option {
+.p-select-option,
+.p-multiselect-option {
   white-space: initial;
 }
 
